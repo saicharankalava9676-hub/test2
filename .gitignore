@@ -1,0 +1,39 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python compiled bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets and local environment variables
+.env
+.env.*
+!.env.example
+
+# Testing, linting, and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local databases, logs, and large data files
+*.log
+*.sqlite3
+data/
+
+# Packaging and build folders
+build/
+dist/
+*.egg-info/
+
+# VS Code personal folder
+.vscode/
+
+# Windows and macOS system files
+Thumbs.db
+Desktop.ini
+.DS_Store
